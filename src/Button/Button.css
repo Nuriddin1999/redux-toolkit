@@ -1,0 +1,23 @@
+.toggle-btn {
+  background-color: #007bff; /* Синий цвет (Bootstrap primary) */
+  color: white; /* Белый текст */
+  font-size: 16px;
+  font-weight: bold;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  position: fixed;
+  top: 10px;
+  left: 10px;
+}
+
+.toggle-btn:hover {
+  background-color: #0056b3; /* Темнее при наведении */
+}
+
+.toggle-btn:active {
+  background-color: #003f80; /* Ещё темнее при нажатии */
+  transform: scale(0.95);
+}
